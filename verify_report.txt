@@ -1,0 +1,32 @@
+KOT001 [OK]: corner_alpha=0 centre_alpha=255 opaque=30% edge_pct=1.9%
+KOT002 [OK]: corner_alpha=0 centre_alpha=255 opaque=32% edge_pct=1.7%
+KOT003 [OK]: corner_alpha=0 centre_alpha=255 opaque=32% edge_pct=1.7%
+KOT004 [OK]: corner_alpha=0 centre_alpha=255 opaque=33% edge_pct=1.6%
+KOT005 [OK]: corner_alpha=0 centre_alpha=255 opaque=27% edge_pct=2.7%
+KOT006 [OK]: corner_alpha=0 centre_alpha=255 opaque=32% edge_pct=1.5%
+KOT007 [OK]: corner_alpha=0 centre_alpha=255 opaque=38% edge_pct=2.8%
+KOT008 [OK]: corner_alpha=0 centre_alpha=255 opaque=27% edge_pct=3.0%
+KOT009 [OK]: corner_alpha=0 centre_alpha=255 opaque=37% edge_pct=2.2%
+KOT010 [OK]: corner_alpha=0 centre_alpha=255 opaque=35% edge_pct=1.6%
+KOT011 [OK]: corner_alpha=0 centre_alpha=255 opaque=42% edge_pct=1.7%
+KOT012 [OK]: corner_alpha=0 centre_alpha=255 opaque=31% edge_pct=1.5%
+KOT013 [OK]: corner_alpha=0 centre_alpha=255 opaque=30% edge_pct=1.6%
+KOT014 [OK]: corner_alpha=0 centre_alpha=255 opaque=30% edge_pct=1.5%
+KOT015 [OK]: corner_alpha=0 centre_alpha=255 opaque=27% edge_pct=1.4%
+KOT016 [OK]: corner_alpha=0 centre_alpha=255 opaque=35% edge_pct=2.1%
+KOT017 [OK]: corner_alpha=0 centre_alpha=255 opaque=35% edge_pct=1.7%
+KOT018 [OK]: corner_alpha=0 centre_alpha=255 opaque=38% edge_pct=1.7%
+KOT019 [OK]: corner_alpha=0 centre_alpha=255 opaque=34% edge_pct=2.7%
+KOT020 [OK]: corner_alpha=0 centre_alpha=255 opaque=33% edge_pct=2.2%
+KOT021 [OK]: corner_alpha=0 centre_alpha=255 opaque=31% edge_pct=3.1%
+KOT022 [OK]: corner_alpha=0 centre_alpha=255 opaque=35% edge_pct=3.2%
+KOT023 [OK]: corner_alpha=0 centre_alpha=255 opaque=32% edge_pct=2.1%
+KOT024 [OK]: corner_alpha=0 centre_alpha=255 opaque=29% edge_pct=3.4%
+KOT025 [OK]: corner_alpha=0 centre_alpha=255 opaque=35% edge_pct=3.2%
+KOT026 [OK]: corner_alpha=0 centre_alpha=255 opaque=36% edge_pct=2.6%
+KOT027 [OK]: corner_alpha=0 centre_alpha=255 opaque=34% edge_pct=2.2%
+KOT028 [OK]: corner_alpha=0 centre_alpha=255 opaque=33% edge_pct=1.8%
+KOT029 [OK]: corner_alpha=0 centre_alpha=255 opaque=35% edge_pct=3.2%
+KOT030 [OK]: corner_alpha=0 centre_alpha=255 opaque=43% edge_pct=2.9%
+
+All cutouts passed quality check.

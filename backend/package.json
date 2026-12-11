@@ -1,0 +1,45 @@
+{
+  "name": "velora-backend",
+  "version": "1.0.0",
+  "description": "Velora corporate gifting platform — Express API",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test:api": "tsx src/scripts/apiSmokeTest.ts",
+    "test:stage8": "tsx src/scripts/stage8DashboardSmokeTest.ts",
+    "test:pricing": "tsx src/scripts/pricingSmokeTest.ts",
+    "test:atlas": "tsx src/scripts/atlasSmokeTest.ts",
+    "test:hamper-persistence": "tsx src/scripts/hamperPersistenceSmokeTest.ts",
+    "test:quotation-persistence": "tsx src/scripts/stage7QuotationSmokeTest.ts",
+    "test:stage9": "tsx src/scripts/stage9AdminSmokeTest.ts",
+    "test:catalogue": "tsx --test src/tests/catalogue.test.ts",
+    "admin:create": "tsx src/scripts/createAdmin.ts"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^5.0.1",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^9.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.4",
+    "pdfkit": "^0.17.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^22.10.2",
+    "@types/pdfkit": "^0.17.3",
+    "@types/supertest": "^7.2.1",
+    "supertest": "^7.3.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
